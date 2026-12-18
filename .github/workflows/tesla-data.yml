@@ -1,0 +1,50 @@
+name: Refresh Tesla data
+
+on:
+  schedule:
+    - cron: "15 15,18,21 * * 1-5"
+    - cron: "0 14 * * 0,6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tesla-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pull last snapshot
+        run: |
+          mkdir -p out
+          if git fetch --depth=1 origin tesla-data; then
+            git show origin/tesla-data:feed.json > out/feed.json || rm -f out/feed.json
+          else
+            echo "No snapshot yet"
+          fi
+
+      - name: Fetch news and stock
+        run: python tesla-hub/scripts/fetch_data.py out/feed.json
+
+      - name: Publish snapshot
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd out
+          printf "Data snapshot for the Tesla Hub page, rewritten on every run of the Refresh Tesla data workflow.\n" > README.md
+          git init -q -b tesla-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.json README.md
+          git commit -q -m "Data snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" tesla-data
