@@ -19,7 +19,7 @@ GitHub Pages only serves static files, so the page can't call finance or news AP
 ```
 GitHub Actions (cron)
    └─ scripts/fetch_data.py
-        ├─ TSLA quote + 60 day history   Yahoo Finance chart endpoint, Stooq as backup
+        ├─ TSLA quote + 60 day history   Yahoo Finance first, then CNBC, Nasdaq and Stooq as backups
         └─ News                          Electrek, Teslarati and Google News RSS
    └─ writes feed.json and force pushes it to the tesla-data branch
 
@@ -39,7 +39,7 @@ A few design choices worth calling out:
 
 - **Data lives on its own branch.** The workflow rewrites a single commit on `tesla-data` each run, so the main branch history stays clean and the Pages site isn't rebuilt every few hours.
 - **Failures don't wipe the page.** If a source is down, the script keeps the last good stock or news data and records which feeds failed in `news_sources`.
-- **Backup quote source.** If Yahoo rate limits the runner, the script falls back to Stooq's free daily CSV.
+- **Backup quote sources.** Yahoo often rate limits GitHub runners, so the script falls through to CNBC, then Nasdaq, then Stooq until one answers.
 - **The fetcher only uses the Python standard library**, so the workflow has nothing to install.
 - **Untrusted text is never injected as HTML.** Headlines come from outside feeds, so the page builds every element with `textContent` and `createElement`.
 

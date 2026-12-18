@@ -167,32 +167,64 @@ def stock_from_nasdaq():
         return None
 
 
+def cnbc_history():
+    try:
+        raw = json.loads(get(f"https://ts-api.cnbc.com/harmony/app/charts/3M.json?symbol={SYMBOL}", tries=2))
+        bars = raw["barData"]["priceBars"]
+        out = []
+        for bar in bars:
+            stamp = str(bar["tradeTime"])
+            out.append({
+                "t": f"{stamp[0:4]}-{stamp[4:6]}-{stamp[6:8]}",
+                "c": round(num(bar["close"]), 2),
+                "h": num(bar.get("high")),
+                "l": num(bar.get("low")),
+            })
+        out.sort(key=lambda r: r["t"])
+        return out
+    except Exception as err:
+        print(f"cnbc history failed: {err}")
+        return []
+
+
 def stock_from_cnbc():
     try:
         url = ("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol"
                f"?symbols={SYMBOL}&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json")
         quote = json.loads(get(url, tries=2))["FormattedQuoteResult"]["FormattedQuote"][0]
         price = num(quote["last"])
-        prev = num(quote.get("previous_day_closing")) or round(price - num(quote["change"]), 2)
-        stamp = quote.get("last_time")
-        try:
-            as_of = datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%S.%f%z").astimezone(timezone.utc).isoformat()
-        except Exception:
-            as_of = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        prev = round(price - num(quote["change"]), 2)
+        stamp = str(quote.get("last_time") or "")
+        as_of = None
+        for fmt in ("%Y-%m-%dT%H:%M:%S.%f%z", "%Y-%m-%d"):
+            try:
+                parsed = datetime.strptime(stamp, fmt)
+                if parsed.tzinfo is None:
+                    parsed = parsed.replace(hour=16, tzinfo=ZoneInfo("America/New_York"))
+                as_of = parsed.astimezone(timezone.utc).isoformat()
+                break
+            except ValueError:
+                continue
+        as_of = as_of or datetime.now(timezone.utc).isoformat(timespec="seconds")
+        bars = cnbc_history()
+        high = num(quote.get("high")) or None
+        low = num(quote.get("low")) or None
+        if bars and bars[-1]["t"] == as_of[:10] and not high:
+            high, low = bars[-1]["h"], bars[-1]["l"]
         return {
             "symbol": SYMBOL,
             "price": round(price, 2),
             "previous_close": round(prev, 2),
             "change": round(price - prev, 2),
             "change_pct": round((price - prev) / prev * 100, 2),
-            "day_high": num(quote.get("high")),
-            "day_low": num(quote.get("low")),
+            "day_high": high,
+            "day_low": low,
             "year_high": num(quote.get("yrhiprice")),
             "year_low": num(quote.get("yrloprice")),
             "volume": int(num(quote.get("volume")) or 0) or None,
             "currency": "USD",
             "as_of": as_of,
-            "history": None,
+            "history": [{"t": b["t"], "c": b["c"]} for b in bars[-60:]] or None,
             "source": "CNBC",
         }
     except Exception as err:
@@ -301,7 +333,7 @@ def main():
             old = {}
 
     stock = None
-    for source in (stock_from_yahoo, stock_from_nasdaq, stock_from_cnbc, stock_from_stooq):
+    for source in (stock_from_yahoo, stock_from_cnbc, stock_from_nasdaq, stock_from_stooq):
         stock = source()
         if stock:
             break
