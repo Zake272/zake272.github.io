@@ -19,6 +19,11 @@ SYMBOL = "TSLA"
 MAX_NEWS = 24
 NEWS_DAYS = 10
 
+RELEVANT = re.compile(
+    r"tesla|tsla|cybertruck|cybercab|robotaxi|model [3sxy]\b|\bfsd\b|full self.driving|supercharg|optimus|gigafactory|megapack|powerwall|\bsemi\b",
+    re.IGNORECASE,
+)
+
 NEWS_FEEDS = [
     ("Electrek", "https://electrek.co/guides/tesla/feed/"),
     ("Teslarati", "https://www.teslarati.com/feed/"),
@@ -296,7 +301,7 @@ def read_feed(name, url):
             suffix = " - " + source
             if title.endswith(suffix):
                 title = title[: -len(suffix)]
-        if name == "Google News" and "tesla" not in title.lower() and "musk" not in title.lower() and "cybertruck" not in title.lower():
+        if not RELEVANT.search(title):
             continue
         items.append({"title": title, "url": link, "source": source, "published": published.astimezone(timezone.utc).isoformat()})
     return items
