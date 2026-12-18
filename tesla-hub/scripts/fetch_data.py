@@ -5,11 +5,13 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("feed.json")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -24,17 +26,36 @@ NEWS_FEEDS = [
 ]
 
 
-def get(url, tries=3):
+def get(url, tries=3, headers=None, timeout=20):
     last = None
+    base = {"User-Agent": UA, "Accept": "*/*", "Accept-Language": "en-US,en;q=0.9"}
+    base.update(headers or {})
     for attempt in range(tries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-            with urllib.request.urlopen(req, timeout=25) as res:
+            req = urllib.request.Request(url, headers=base)
+            with urllib.request.urlopen(req, timeout=timeout) as res:
                 return res.read()
+        except urllib.error.HTTPError as err:
+            last = err
+            if err.code in (401, 403, 404, 429):
+                break
+            time.sleep(2 + attempt * 3)
         except Exception as err:
             last = err
             time.sleep(2 + attempt * 3)
     raise last
+
+
+def num(value):
+    if value is None:
+        return None
+    if isinstance(value, (int, float)):
+        return float(value)
+    text = re.sub(r"[^0-9.\-]", "", str(value))
+    try:
+        return float(text)
+    except ValueError:
+        return None
 
 
 def iso(ts):
@@ -45,7 +66,7 @@ def stock_from_yahoo():
     for host in ("query1", "query2"):
         url = f"https://{host}.finance.yahoo.com/v8/finance/chart/{SYMBOL}?range=3mo&interval=1d"
         try:
-            data = json.loads(get(url))
+            data = json.loads(get(url, tries=2))
             result = data["chart"]["result"][0]
             meta = result["meta"]
             closes = result["indicators"]["quote"][0]["close"]
@@ -74,9 +95,114 @@ def stock_from_yahoo():
     return None
 
 
+def nasdaq_time(text):
+    if not text:
+        return None
+    cleaned = re.sub(r"\s+(ET|EST|EDT)$", "", text.replace("DT:", "").strip())
+    for fmt in ("%b %d, %Y %I:%M %p", "%b %d, %Y"):
+        try:
+            local = datetime.strptime(cleaned, fmt).replace(tzinfo=ZoneInfo("America/New_York"))
+            if fmt == "%b %d, %Y":
+                local = local.replace(hour=16)
+            return local.astimezone(timezone.utc).isoformat()
+        except ValueError:
+            continue
+    return None
+
+
+def nasdaq_json(path):
+    headers = {
+        "Accept": "application/json, text/plain, */*",
+        "Origin": "https://www.nasdaq.com",
+        "Referer": "https://www.nasdaq.com/",
+    }
+    return json.loads(get("https://api.nasdaq.com/api/quote/" + path, tries=2, headers=headers))["data"]
+
+
+def nasdaq_history():
+    start = (datetime.now(timezone.utc) - timedelta(days=100)).date().isoformat()
+    data = nasdaq_json(f"{SYMBOL}/historical?assetclass=stocks&fromdate={start}&limit=120")
+    rows = data["tradesTable"]["rows"]
+    out = []
+    for row in rows:
+        month, day, year = row["date"].split("/")
+        out.append({"t": f"{year}-{month}-{day}", "c": round(num(row["close"]), 2)})
+    out.sort(key=lambda r: r["t"])
+    return out[-60:]
+
+
+def stock_from_nasdaq():
+    try:
+        info = nasdaq_json(f"{SYMBOL}/info?assetclass=stocks")
+        primary = info["primaryData"]
+        summary = nasdaq_json(f"{SYMBOL}/summary?assetclass=stocks")["summaryData"]
+        price = num(primary["lastSalePrice"])
+        change = num(primary["netChange"])
+        prev = num(summary.get("PreviousClose", {}).get("value")) or round(price - change, 2)
+        day = str(summary.get("TodayHighLow", {}).get("value", "")).split("/")
+        year = str(summary.get("FiftyTwoWeekHighLow", {}).get("value", "")).split("/")
+        try:
+            history = nasdaq_history()
+        except Exception as err:
+            print(f"nasdaq history failed: {err}")
+            history = None
+        return {
+            "symbol": SYMBOL,
+            "price": round(price, 2),
+            "previous_close": round(prev, 2),
+            "change": round(price - prev, 2),
+            "change_pct": round((price - prev) / prev * 100, 2),
+            "day_high": num(day[0]) if len(day) == 2 else None,
+            "day_low": num(day[1]) if len(day) == 2 else None,
+            "year_high": num(year[0]) if len(year) == 2 else None,
+            "year_low": num(year[1]) if len(year) == 2 else None,
+            "volume": int(num(summary.get("ShareVolume", {}).get("value")) or 0) or None,
+            "currency": "USD",
+            "as_of": nasdaq_time(primary.get("lastTradeTimestamp")) or datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "history": history,
+            "source": "Nasdaq",
+        }
+    except Exception as err:
+        print(f"nasdaq failed: {err}")
+        return None
+
+
+def stock_from_cnbc():
+    try:
+        url = ("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol"
+               f"?symbols={SYMBOL}&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json")
+        quote = json.loads(get(url, tries=2))["FormattedQuoteResult"]["FormattedQuote"][0]
+        price = num(quote["last"])
+        prev = num(quote.get("previous_day_closing")) or round(price - num(quote["change"]), 2)
+        stamp = quote.get("last_time")
+        try:
+            as_of = datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%S.%f%z").astimezone(timezone.utc).isoformat()
+        except Exception:
+            as_of = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        return {
+            "symbol": SYMBOL,
+            "price": round(price, 2),
+            "previous_close": round(prev, 2),
+            "change": round(price - prev, 2),
+            "change_pct": round((price - prev) / prev * 100, 2),
+            "day_high": num(quote.get("high")),
+            "day_low": num(quote.get("low")),
+            "year_high": num(quote.get("yrhiprice")),
+            "year_low": num(quote.get("yrloprice")),
+            "volume": int(num(quote.get("volume")) or 0) or None,
+            "currency": "USD",
+            "as_of": as_of,
+            "history": None,
+            "source": "CNBC",
+        }
+    except Exception as err:
+        print(f"cnbc failed: {err}")
+        return None
+
+
 def stock_from_stooq():
     try:
-        raw = get("https://stooq.com/q/d/l/?s=tsla.us&i=d").decode("utf-8", "ignore")
+        raw = get("https://stooq.com/q/d/l/?s=tsla.us&i=d", tries=1, timeout=15).decode("utf-8", "ignore")
         rows = [r for r in csv.DictReader(io.StringIO(raw)) if r.get("Close")]
         if len(rows) < 2:
             return None
@@ -174,7 +300,19 @@ def main():
         except Exception:
             old = {}
 
-    stock = stock_from_yahoo() or stock_from_stooq()
+    stock = None
+    for source in (stock_from_yahoo, stock_from_nasdaq, stock_from_cnbc, stock_from_stooq):
+        stock = source()
+        if stock:
+            break
+    if stock and not stock.get("history"):
+        previous = old.get("stock") or {}
+        history = previous.get("history") or []
+        if history:
+            today = stock["as_of"][:10]
+            history = [h for h in history if h["t"] < today][-59:]
+            history.append({"t": today, "c": stock["price"]})
+        stock["history"] = history
     news, status = load_news()
 
     payload = {
