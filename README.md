@@ -8,3 +8,4 @@ A single page, hand written in HTML and CSS with no frameworks, hosted on GitHub
 
 - [ad-home-lab](https://github.com/Zake272/ad-home-lab): Windows Server and Active Directory home lab
 - [python-log-analyzer](https://github.com/Zake272/python-log-analyzer): SSH failed login analyzer in Python
+- [Tesla Hub](https://zake272.github.io/tesla-hub/): Tesla news, TSLA price and a searchable software update changelog, refreshed by GitHub Actions ([source](tesla-hub))

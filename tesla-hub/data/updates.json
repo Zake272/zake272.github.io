@@ -1,0 +1,293 @@
+{
+  "tags": ["FSD", "Navigation", "Charging", "Safety", "Cameras", "Grok", "Media", "Display", "Fun", "Security"],
+  "releases": [
+    {
+      "version": "2026.44.25.7",
+      "date": "2026-12-15",
+      "title": "FSD (Supervised) v15.1.2",
+      "type": "point",
+      "summary": "Holiday branch build that carries FSD v15.1.2 for HW4 cars in North America.",
+      "highlights": [
+        { "name": "FSD (Supervised) v15.1.2", "detail": "Bug fix follow up to v15.1.1 with the same feature set, built on top of the Holiday Update.", "tags": ["FSD"] },
+        { "name": "Tesla Reality View", "detail": "Generated view from a virtual camera above the car that shows what FSD is planning to do.", "tags": ["FSD", "Display"] },
+        { "name": "Speed Camera Slowdown", "detail": "FSD can ease off for detected speed cameras. Pressing the accelerator or raising the speed profile cancels it.", "tags": ["FSD"] },
+        { "name": "Bike Rack Mode", "detail": "FSD and Autosteer stay available with a bike rack mounted, and FSD pulls over near the destination instead of reversing.", "tags": ["FSD"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2026.44.25.7/release-notes"
+    },
+    {
+      "version": "2026.44.25",
+      "date": "2026-12-12",
+      "title": "Holiday Update 2026",
+      "type": "major",
+      "summary": "The big year end update: camera views while driving, Grok texting, decals, phone as a game controller and a pile of media upgrades.",
+      "highlights": [
+        { "name": "Rear and Side Camera View", "detail": "Keep the rear camera up while driving, add the side cameras, and set the rear view to pop up on its own.", "tags": ["Cameras", "Safety"] },
+        { "name": "Blind Spot Camera", "detail": "Shows on both the touchscreen and instrument cluster with the turn signal, loads faster, and now reaches legacy Intel Model S and X.", "tags": ["Cameras", "Safety"] },
+        { "name": "Grok Text Messaging", "detail": "Grok can read and send texts over Bluetooth when Sync Messages is on, with extra voice options.", "tags": ["Grok"] },
+        { "name": "Grok Bots", "detail": "Talk to your Grok Bots directly and jump back to them from the status bar.", "tags": ["Grok"] },
+        { "name": "Grok on Intel cars", "detail": "Grok arrives on Intel based Model 3 and Model Y.", "tags": ["Grok"] },
+        { "name": "Seat, Steering and Mirror Controls", "detail": "New touchscreen tabs for adjusting the seats, steering column and mirrors.", "tags": ["Display"] },
+        { "name": "XL Text Size", "detail": "A size above Large for the touchscreen, set in Park with the language on English.", "tags": ["Display"] },
+        { "name": "Paint Shop Decals", "detail": "A Decals tab for placing and sizing decals on the car model, with custom uploads from the phone app.", "tags": ["Fun", "Display"] },
+        { "name": "Santa Mode", "detail": "New festive scene, greetings for people walking up to the car, and the Elf Carnival light show.", "tags": ["Fun"] },
+        { "name": "Mobile App Game Controller", "detail": "Use your phone as a controller for Arcade games.", "tags": ["Fun"] },
+        { "name": "Roadster Stunt Arena", "detail": "New Arcade game with hovering, wall riding and car jumps, playable in Park.", "tags": ["Fun"] },
+        { "name": "Navigation Improvements", "detail": "Swipe to manage favorites and trip stops, and arrival time shows in the destination's local time zone.", "tags": ["Navigation"] },
+        { "name": "Streaming and music", "detail": "HBO Max and Disney+ sign in for Theater, a redesigned TIDAL app, Spotify AI DJ, and live scores in SiriusXM Sports.", "tags": ["Media"] },
+        { "name": "Turn Off Rear Display", "detail": "Lock the rear screen and power it down. It wakes again when unlocked.", "tags": ["Display"] },
+        { "name": "Security Improvements", "detail": "Security fixes included.", "tags": ["Security"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2026.44.25/release-notes"
+    },
+    {
+      "version": "2026.44.3.1",
+      "date": "2026-11-26",
+      "title": "Turning radius and collision evasion",
+      "type": "point",
+      "summary": "Driving and charging quality of life, plus FSD v14.3 Lite for HW3 cars.",
+      "highlights": [
+        { "name": "Improved Turning Radius", "detail": "Tighter turning radius at parking lot speeds.", "tags": ["Navigation"] },
+        { "name": "User Presence Detection", "detail": "The car stays on when passengers are still inside, even without a key detected.", "tags": ["Safety"] },
+        { "name": "Manual Battery Preconditioning", "detail": "Warm the battery for fast charging on demand, including from the phone app.", "tags": ["Charging"] },
+        { "name": "Charger Network View", "detail": "Charger pins cluster at normal zoom so coverage is easier to read.", "tags": ["Charging", "Navigation"] },
+        { "name": "Automatic Collision Evasion", "detail": "On HW4, FSD (Supervised) can step in during manual driving if the driver seems inattentive.", "tags": ["FSD", "Safety"] },
+        { "name": "FSD (Supervised) v14.3 Lite", "detail": "Brings V14 learnings to HW3 and adds parking, unparking and reversing.", "tags": ["FSD"] },
+        { "name": "FSD (Supervised) v14.3.13", "detail": "Training, vision, parking and emergency vehicle handling improvements on HW4.", "tags": ["FSD"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2026.44.3.1/release-notes"
+    },
+    {
+      "version": "2026.38.6.11",
+      "date": "2026-11-21",
+      "title": "FSD (Supervised) v15.0.1",
+      "type": "point",
+      "summary": "First wide release of FSD v15.",
+      "highlights": [
+        { "name": "FSD (Supervised) v15.0.1", "detail": "Upgraded end to end driving network with a new vision encoder, better navigation, parking spot selection and driver monitoring.", "tags": ["FSD"] },
+        { "name": "Tesla Reality View", "detail": "Generated overhead view that shows what FSD plans to do next.", "tags": ["FSD", "Display"] },
+        { "name": "Speed Camera Slowdown", "detail": "FSD can slow for detected speed cameras.", "tags": ["FSD"] },
+        { "name": "Bike Rack Mode", "detail": "FSD and Autosteer work with a bike rack installed.", "tags": ["FSD"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes"
+    },
+    {
+      "version": "2026.38.3",
+      "date": "2026-10-06",
+      "title": "Halloween Mode",
+      "type": "point",
+      "summary": "Fall seasonal content plus an emergency option for Supercharging.",
+      "highlights": [
+        { "name": "Halloween Mode", "detail": "Spooky visuals and sounds, flickering lights, scheduled light shows and a photobooth effect.", "tags": ["Fun"] },
+        { "name": "Emergency Drive Away", "detail": "Shift into Drive with a Supercharger cable still connected, meant for emergencies only.", "tags": ["Charging", "Safety"] },
+        { "name": "Set Arrival Energy", "detail": "Pick how much charge you want left on arrival from the phone app.", "tags": ["Charging", "Navigation"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2026.38.3/release-notes"
+    },
+    {
+      "version": "2026.38",
+      "date": "2026-09-30",
+      "title": "Headlight leveling and site maps",
+      "type": "major",
+      "summary": "Smarter low beams, live Supercharger site maps and Grok leaves beta.",
+      "highlights": [
+        { "name": "Dynamic Headlight Leveling", "detail": "Low beams adjust their aim for road conditions and traffic to cut glare for other drivers.", "tags": ["Safety"] },
+        { "name": "Supercharger Site Maps", "detail": "Detailed site layouts with live stall availability at pilot locations.", "tags": ["Charging"] },
+        { "name": "Visual Updates", "detail": "Sharper car renders and a richer park scene, with Unreal Engine parked visuals coming to HW3 cars that have AMD Ryzen.", "tags": ["Display"] },
+        { "name": "Grok out of beta", "detail": "The beta label comes off Grok.", "tags": ["Grok"] },
+        { "name": "Security Improvements", "detail": "Security fixes included.", "tags": ["Security"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2026.38/release-notes"
+    },
+    {
+      "version": "2026.32.3",
+      "date": "2026-09-09",
+      "title": "Third party charger preconditioning",
+      "type": "point",
+      "summary": "Better road trips on non Tesla chargers and a recall fix delivered over the air.",
+      "highlights": [
+        { "name": "Fast Charger Preconditioning", "detail": "The battery preconditions on the way to a third party fast charger picked on the map.", "tags": ["Charging"] },
+        { "name": "Wheel Selection", "detail": "New wheel options for customizing how the car looks on screen.", "tags": ["Display"] },
+        { "name": "Apple Music Library", "detail": "Saved songs, albums and playlists now show in the Library.", "tags": ["Media"] },
+        { "name": "Recall fix", "detail": "Includes the fix for an EU recall with no service visit needed.", "tags": ["Safety"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2026.32.3/release-notes"
+    },
+    {
+      "version": "2026.26",
+      "date": "2026-07-26",
+      "title": "Summer Update",
+      "type": "major",
+      "summary": "Grok gets real car commands, navigation learns your habits, and new traction modes arrive.",
+      "highlights": [
+        { "name": "Grok Commands", "detail": "Grok can place calls, play music, change the climate and search the Controls panel.", "tags": ["Grok"] },
+        { "name": "Hey Grok", "detail": "Wake Grok by voice, with selectable voices and personalities and a new speech to speech engine.", "tags": ["Grok"] },
+        { "name": "Preferred Routes", "detail": "Navigation favors routes you already drive when Online Routing is on.", "tags": ["Navigation"] },
+        { "name": "Automatic Navigation", "detail": "Suggests and routes to places you visit often, not only Home, Work and calendar events.", "tags": ["Navigation"] },
+        { "name": "Traction Control Modes", "detail": "Auto, Slippery Surface and Stuck Assist, with Auto restored at the start of each drive.", "tags": ["Safety"] },
+        { "name": "Camera Preview", "detail": "Open Camera Preview outside of Park and view single cameras.", "tags": ["Cameras"] },
+        { "name": "Custom Wraps", "detail": "Upload your own wrap designs from phone photos.", "tags": ["Fun", "Display"] },
+        { "name": "Caraoke with Scoring", "detail": "Scores your singing in Park, and passengers can add songs from their phones.", "tags": ["Fun", "Media"] },
+        { "name": "Supercharger Search", "detail": "Find Superchargers by name in destination search.", "tags": ["Charging", "Navigation"] },
+        { "name": "Security Improvements", "detail": "Security fixes included.", "tags": ["Security"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2026.26/release-notes"
+    },
+    {
+      "version": "2026.20",
+      "date": "2026-05-30",
+      "title": "Encrypted dashcam clips",
+      "type": "major",
+      "summary": "Privacy and parental controls, weather on the map and tappable points of interest.",
+      "highlights": [
+        { "name": "Dashcam Clip Encryption", "detail": "Clips saved to USB are encrypted so only your car can play them, with a decrypt option in the viewer and a web tool.", "tags": ["Security", "Cameras"] },
+        { "name": "Parental Controls", "detail": "Block Browser, Theater and Arcade even while parked.", "tags": ["Safety"] },
+        { "name": "Hey Grok", "detail": "Voice assistant from xAI for navigation and reminders.", "tags": ["Grok"] },
+        { "name": "Weather Maps", "detail": "Rain and snow on the map plus the past hour of weather. Needs Premium Connectivity.", "tags": ["Navigation"] },
+        { "name": "Points of Interest", "detail": "Tap places on the map to explore them or start navigation.", "tags": ["Navigation"] },
+        { "name": "Bus Lanes", "detail": "Navigation shows bus lanes so you know which lanes you can use.", "tags": ["Navigation"] },
+        { "name": "Security Improvements", "detail": "Security fixes included.", "tags": ["Security"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2026.20/release-notes"
+    },
+    {
+      "version": "2026.14",
+      "date": "2026-04-15",
+      "title": "Self-Driving app and overnight updates",
+      "type": "major",
+      "summary": "One of the biggest releases of the year, with toll estimates, overnight installs and a much better dashcam.",
+      "highlights": [
+        { "name": "Self-Driving App", "detail": "Subscribe to FSD in one tap and see your self-driving stats.", "tags": ["FSD"] },
+        { "name": "Estimated Toll Fees", "detail": "Each route option shows its estimated toll cost.", "tags": ["Navigation"] },
+        { "name": "Automatic Software Updates", "detail": "Downloaded updates can install overnight while parked.", "tags": ["Security"] },
+        { "name": "Chime When Light Is Green", "detail": "A chime when the light you are waiting at turns green.", "tags": ["Safety"] },
+        { "name": "Blind Spot Warning Accent Lights", "detail": "Interior accent lights turn red for objects in the blind spot or approaching while parked.", "tags": ["Safety"] },
+        { "name": "Dashcam Viewer Updates", "detail": "Recent footage goes back 24 hours, clips can be saved, and downloads include speed and steering data.", "tags": ["Cameras"] },
+        { "name": "Live Camera View", "detail": "Check the cabin remotely from the phone app.", "tags": ["Cameras"] },
+        { "name": "Trips", "detail": "The Energy app can create and track multiple trips.", "tags": ["Charging"] },
+        { "name": "Supercharger Pricing Filter", "detail": "Limit routing to Superchargers with Tesla pricing.", "tags": ["Charging", "Navigation"] },
+        { "name": "Immersive Sound Upgrade", "detail": "A wider soundstage for streaming audio on Premium Immersive Sound.", "tags": ["Media"] },
+        { "name": "Paint Shop and Pet Mode", "detail": "Customize the car avatar with tints, wraps and plates, and pick and name an on screen pet.", "tags": ["Fun"] },
+        { "name": "Security Improvements", "detail": "Security fixes and an in car browser bump from Chromium 136 to 140.", "tags": ["Security"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2026.14/release-notes"
+    },
+    {
+      "version": "2026.2.11",
+      "date": "2026-03-24",
+      "title": "Active Road Noise Reduction",
+      "type": "point",
+      "summary": "A quieter cabin on rough roads, plus Grok navigation commands and child detection for more cars.",
+      "highlights": [
+        { "name": "Active Road Noise Reduction", "detail": "Uses the seat microphones and speakers to cancel low frequency noise on rough roads.", "tags": ["Media"] },
+        { "name": "Grok Navigation Commands (Beta)", "detail": "Add and edit navigation destinations by asking Grok.", "tags": ["Grok", "Navigation"] },
+        { "name": "Unlatching Charge Cable", "detail": "Hold the rear left door handle for 3 seconds to stop charging and release the cable.", "tags": ["Charging"] },
+        { "name": "Child Left Alone Detection", "detail": "Lights, a tone and a phone alert if an unattended child is detected.", "tags": ["Safety"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2026.2.11/release-notes"
+    },
+    {
+      "version": "2026.8",
+      "date": "2026-03-12",
+      "title": "Naming changes and Comfort Braking",
+      "type": "major",
+      "summary": "Small release with renamed driver assist features and smoother stops.",
+      "highlights": [
+        { "name": "Autopilot Naming Update", "detail": "Navigate on Autopilot becomes Navigate on Autosteer and the FSD Computer becomes the AI Computer. Behavior is unchanged.", "tags": ["FSD"] },
+        { "name": "Comfort Braking", "detail": "Model Y comes to a smoother full stop during normal braking.", "tags": ["Safety"] },
+        { "name": "Blind Spot Warning While Parked", "detail": "On Cybertruck, opening a door with something approaching triggers a light, a chime and a short delay.", "tags": ["Safety"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2026.8/release-notes"
+    },
+    {
+      "version": "2025.44.25.1",
+      "date": "2025-12-08",
+      "title": "Holiday Update 2025",
+      "type": "major",
+      "summary": "Grok learns navigation, Photobooth, HOV routing and alerts for phones left behind.",
+      "highlights": [
+        { "name": "Grok Navigation Commands (Beta)", "detail": "Grok can add and edit navigation destinations.", "tags": ["Grok", "Navigation"] },
+        { "name": "Automatic HOV Lane Routing", "detail": "Navigation uses carpool lanes based on time, passengers and local rules.", "tags": ["Navigation"] },
+        { "name": "Phone Left Behind", "detail": "A chime if a phone key or a phone on the charger is left in an empty car.", "tags": ["Safety"] },
+        { "name": "Save Charge Limit by Location", "detail": "The car remembers a charge limit for a parked location and reuses it next time.", "tags": ["Charging"] },
+        { "name": "Supercharger Site Maps", "detail": "3D maps of select Superchargers with live stall status.", "tags": ["Charging"] },
+        { "name": "Dashcam Viewer Update", "detail": "Playback shows speed, steering angle and self-driving state.", "tags": ["Cameras"] },
+        { "name": "Tesla Photobooth", "detail": "Take selfies in the car with filters, stickers and emoji.", "tags": ["Fun"] },
+        { "name": "Santa Mode and Jingle Rush", "detail": "Holiday visuals, snow effects and a new light show you can schedule.", "tags": ["Fun"] },
+        { "name": "SpaceX Docking Simulator", "detail": "3D docking game playable in Park.", "tags": ["Fun"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2025.44.25.1/release-notes"
+    },
+    {
+      "version": "2025.38",
+      "date": "2025-10-09",
+      "title": "3D buildings",
+      "type": "major",
+      "summary": "A richer map and more dashcam detail.",
+      "highlights": [
+        { "name": "3D Buildings", "detail": "Map View shows detailed buildings and cityscapes. Needs Premium Connectivity.", "tags": ["Navigation", "Display"] },
+        { "name": "Dashcam Viewer Updates", "detail": "Event details include street names and the mobile viewer streams at higher resolution.", "tags": ["Cameras"] },
+        { "name": "New Scroll Wheel Functions", "detail": "More left scroll wheel shortcuts like Mute Navigation and Music Light Sync.", "tags": ["Display"] },
+        { "name": "Grok (Beta)", "detail": "Chat with Grok, without car commands yet.", "tags": ["Grok"] },
+        { "name": "Onboarding Guide", "detail": "Built in walkthrough of everyday controls.", "tags": ["Display"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2025.38/release-notes"
+    },
+    {
+      "version": "2025.32",
+      "date": "2025-08-20",
+      "title": "Low Power Mode",
+      "type": "major",
+      "summary": "Save energy while parked.",
+      "highlights": [
+        { "name": "Low Power Mode", "detail": "Turns off power hungry features while parked, by hand or at a battery level you choose.", "tags": ["Charging"] },
+        { "name": "Dog Mode minimum", "detail": "Dog Mode can be set as low as 64°F (18°C).", "tags": ["Safety"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2025.32/release-notes"
+    },
+    {
+      "version": "2025.26",
+      "date": "2025-07-12",
+      "title": "Grok arrives",
+      "type": "major",
+      "summary": "First Grok release plus child detection and music synced lighting.",
+      "highlights": [
+        { "name": "Grok (Beta)", "detail": "Chat with xAI's assistant. Needs Premium Connectivity or WiFi and can't control the car yet.", "tags": ["Grok"] },
+        { "name": "Child Left Alone Detection", "detail": "Lights, an alert and a phone notification if an unattended child is detected.", "tags": ["Safety"] },
+        { "name": "Light Sync", "detail": "Ambient lighting reacts to music and can match album art colors.", "tags": ["Fun", "Media"] },
+        { "name": "Site Info at Arrival", "detail": "Charger alerts share access, parking and restroom details.", "tags": ["Charging"] },
+        { "name": "Audio Settings Update", "detail": "Save multiple equalizer presets.", "tags": ["Media"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2025.26/release-notes"
+    },
+    {
+      "version": "2025.20",
+      "date": "2025-05-30",
+      "title": "Unlatching charge cable",
+      "type": "major",
+      "summary": "Small but handy charging changes.",
+      "highlights": [
+        { "name": "Unlatching Charge Cable", "detail": "Hold the rear left door handle for 3 seconds to stop charging and release the cable.", "tags": ["Charging"] },
+        { "name": "Supercharging Live Activity", "detail": "Charging progress shows as a Live Activity on iPhone and Apple Watch.", "tags": ["Charging"] },
+        { "name": "Security Improvements", "detail": "Security fixes included.", "tags": ["Security"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2025.20/release-notes"
+    },
+    {
+      "version": "2025.14",
+      "date": "2025-04-12",
+      "title": "Adaptive headlights",
+      "type": "major",
+      "summary": "Adaptive high beams, more route choices and lane departure avoidance.",
+      "highlights": [
+        { "name": "Adaptive Headlights", "detail": "High beams dim around other road users instead of switching off completely.", "tags": ["Safety"] },
+        { "name": "Lane Departure Avoidance", "detail": "The car can now help keep itself in the lane, not just warn.", "tags": ["Safety"] },
+        { "name": "Blind Spot Camera on Driver Screen", "detail": "The blind spot feed can show on the instrument panel.", "tags": ["Cameras"] },
+        { "name": "Alternative Trip Plans", "detail": "Choose Fastest, Best Amenities or Fewer Stops.", "tags": ["Navigation", "Charging"] },
+        { "name": "Avoid Highways", "detail": "Route around major roads when possible.", "tags": ["Navigation"] },
+        { "name": "Keep Accessory Power On", "detail": "Outlets and USB stay powered after you leave, above 20% battery.", "tags": ["Charging"] }
+      ],
+      "source": "https://www.notateslaapp.com/software-updates/version/2025.14/release-notes"
+    }
+  ]
+}

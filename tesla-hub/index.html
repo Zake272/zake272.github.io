@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tesla Hub | News, TSLA and Software Updates</title>
+<meta name="description" content="Tesla news, the TSLA stock price and a searchable history of Tesla software updates, refreshed automatically with GitHub Actions.">
+<meta name="theme-color" content="#0a0b0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312151a'/%3E%3Cpath d='M36 6 14 36h15l-3 22 22-31H33z' fill='%23e8424a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 5 13.2h6.1L9.9 22 19 10.4h-6.2z"/></svg>
+      <span>tesla<b>hub</b></span>
+    </a>
+    <nav>
+      <a href="#market">Market</a>
+      <a href="#news">News</a>
+      <a href="#updates">Updates</a>
+      <a class="hide-sm" href="https://zake272.github.io">Portfolio</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow"><span class="pulse"></span>Auto refreshed with GitHub Actions</p>
+    <h1>Everything Tesla,<br>one page.</h1>
+    <p class="lede">Headlines from around the web, the TSLA share price, and a clean running history of what every software update actually changed.</p>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-label">Latest software</span>
+        <span class="stat-value mono" id="latest-version">...</span>
+        <span class="stat-sub" id="latest-title"></span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">TSLA</span>
+        <span class="stat-value mono" id="hero-price">...</span>
+        <span class="stat-sub" id="hero-change"></span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Data refreshed</span>
+        <span class="stat-value" id="refreshed">...</span>
+        <span class="stat-sub" id="refreshed-exact"></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="market" class="wrap block">
+    <div class="block-head">
+      <h2>Market</h2>
+      <span class="hint" id="stock-source"></span>
+    </div>
+    <div class="panel market">
+      <div class="quote">
+        <div class="ticker">
+          <span class="sym">TSLA</span>
+          <span class="exch">NASDAQ</span>
+        </div>
+        <div class="price mono" id="price">--</div>
+        <div class="change mono" id="change">&nbsp;</div>
+        <div class="asof" id="asof"></div>
+      </div>
+      <div class="chart-box">
+        <div class="range-tabs" role="tablist">
+          <button type="button" class="range" data-days="22">1M</button>
+          <button type="button" class="range on" data-days="60">3M</button>
+        </div>
+        <svg id="chart" viewBox="0 0 600 180" preserveAspectRatio="none" role="img" aria-label="TSLA closing prices"></svg>
+        <div class="chart-foot mono"><span id="chart-start"></span><span id="chart-end"></span></div>
+      </div>
+      <dl class="facts">
+        <div><dt>Prev close</dt><dd class="mono" id="prev-close">--</dd></div>
+        <div><dt>Day range</dt><dd class="mono" id="day-range">--</dd></div>
+        <div><dt>52 week range</dt><dd class="mono" id="year-range">--</dd></div>
+        <div><dt>Volume</dt><dd class="mono" id="volume">--</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="news" class="wrap block">
+    <div class="block-head">
+      <h2>Latest news</h2>
+      <span class="hint" id="news-count"></span>
+    </div>
+    <ol class="news" id="news-list"></ol>
+    <button type="button" class="more" id="news-more" hidden>Show more headlines</button>
+  </section>
+
+  <section id="updates" class="wrap block">
+    <div class="block-head">
+      <h2>Software update changelog</h2>
+      <span class="hint" id="update-count"></span>
+    </div>
+    <div class="controls">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="update-search" placeholder="Search features, like dashcam or grok" autocomplete="off">
+      </label>
+      <select id="year-filter" aria-label="Filter by year"></select>
+      <label class="toggle"><input type="checkbox" id="major-only"> Major releases only</label>
+    </div>
+    <div class="chips" id="tag-chips"></div>
+    <div class="timeline" id="timeline"></div>
+    <p class="empty" id="no-results" hidden>Nothing matches that search yet.</p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Built by <a href="https://zake272.github.io">Zack Willis</a>. Source on <a href="https://github.com/Zake272/zake272.github.io/tree/main/tesla-hub">GitHub</a>.</p>
+  <p class="fine">Unofficial fan project, not affiliated with Tesla, Inc. Prices can be delayed and are not investment advice. Release notes are summarized from public sources and linked on each entry.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
