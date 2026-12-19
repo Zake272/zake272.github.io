@@ -1,0 +1,413 @@
+{
+  "updated_at": "2026-12-19T00:27:43+00:00",
+  "stock": {
+    "symbol": "TSLA",
+    "price": 393.33,
+    "previous_close": 376.03,
+    "change": 17.3,
+    "change_pct": 4.6,
+    "day_high": 393.82,
+    "day_low": 374.59,
+    "year_high": 498.83,
+    "year_low": 297.38,
+    "volume": 47726200,
+    "currency": "USD",
+    "as_of": "2026-12-18T21:15:00+00:00",
+    "history": [
+      {
+        "t": "2026-09-24",
+        "c": 377.94
+      },
+      {
+        "t": "2026-09-25",
+        "c": 372.11
+      },
+      {
+        "t": "2026-09-28",
+        "c": 357.45
+      },
+      {
+        "t": "2026-09-29",
+        "c": 352.84
+      },
+      {
+        "t": "2026-09-30",
+        "c": 354.81
+      },
+      {
+        "t": "2026-10-01",
+        "c": 354.11
+      },
+      {
+        "t": "2026-10-02",
+        "c": 370.59
+      },
+      {
+        "t": "2026-10-05",
+        "c": 378.73
+      },
+      {
+        "t": "2026-10-06",
+        "c": 380.68
+      },
+      {
+        "t": "2026-10-07",
+        "c": 377.81
+      },
+      {
+        "t": "2026-10-08",
+        "c": 375.0
+      },
+      {
+        "t": "2026-10-09",
+        "c": 382.7
+      },
+      {
+        "t": "2026-10-12",
+        "c": 378.03
+      },
+      {
+        "t": "2026-10-13",
+        "c": 375.23
+      },
+      {
+        "t": "2026-10-14",
+        "c": 367.16
+      },
+      {
+        "t": "2026-10-15",
+        "c": 362.44
+      },
+      {
+        "t": "2026-10-16",
+        "c": 354.72
+      },
+      {
+        "t": "2026-10-19",
+        "c": 368.06
+      },
+      {
+        "t": "2026-10-20",
+        "c": 373.71
+      },
+      {
+        "t": "2026-10-21",
+        "c": 386.47
+      },
+      {
+        "t": "2026-10-22",
+        "c": 374.58
+      },
+      {
+        "t": "2026-10-23",
+        "c": 372.22
+      },
+      {
+        "t": "2026-10-26",
+        "c": 391.62
+      },
+      {
+        "t": "2026-10-27",
+        "c": 407.46
+      },
+      {
+        "t": "2026-10-28",
+        "c": 404.22
+      },
+      {
+        "t": "2026-10-29",
+        "c": 403.3
+      },
+      {
+        "t": "2026-10-30",
+        "c": 399.81
+      },
+      {
+        "t": "2026-11-02",
+        "c": 403.82
+      },
+      {
+        "t": "2026-11-03",
+        "c": 398.5
+      },
+      {
+        "t": "2026-11-04",
+        "c": 385.19
+      },
+      {
+        "t": "2026-11-05",
+        "c": 343.69
+      },
+      {
+        "t": "2026-11-06",
+        "c": 358.22
+      },
+      {
+        "t": "2026-11-09",
+        "c": 378.05
+      },
+      {
+        "t": "2026-11-10",
+        "c": 379.78
+      },
+      {
+        "t": "2026-11-11",
+        "c": 390.84
+      },
+      {
+        "t": "2026-11-12",
+        "c": 397.45
+      },
+      {
+        "t": "2026-11-13",
+        "c": 390.22
+      },
+      {
+        "t": "2026-11-16",
+        "c": 379.74
+      },
+      {
+        "t": "2026-11-17",
+        "c": 380.11
+      },
+      {
+        "t": "2026-11-18",
+        "c": 383.72
+      },
+      {
+        "t": "2026-11-19",
+        "c": 374.41
+      },
+      {
+        "t": "2026-11-20",
+        "c": 345.82
+      },
+      {
+        "t": "2026-11-23",
+        "c": 385.46
+      },
+      {
+        "t": "2026-11-24",
+        "c": 384.68
+      },
+      {
+        "t": "2026-11-25",
+        "c": 380.14
+      },
+      {
+        "t": "2026-11-27",
+        "c": 400.0
+      },
+      {
+        "t": "2026-11-30",
+        "c": 413.73
+      },
+      {
+        "t": "2026-12-01",
+        "c": 424.46
+      },
+      {
+        "t": "2026-12-02",
+        "c": 424.59
+      },
+      {
+        "t": "2026-12-03",
+        "c": 424.76
+      },
+      {
+        "t": "2026-12-04",
+        "c": 410.65
+      },
+      {
+        "t": "2026-12-07",
+        "c": 368.12
+      },
+      {
+        "t": "2026-12-08",
+        "c": 364.7
+      },
+      {
+        "t": "2026-12-09",
+        "c": 349.02
+      },
+      {
+        "t": "2026-12-10",
+        "c": 347.87
+      },
+      {
+        "t": "2026-12-11",
+        "c": 349.17
+      },
+      {
+        "t": "2026-12-14",
+        "c": 362.57
+      },
+      {
+        "t": "2026-12-15",
+        "c": 366.18
+      },
+      {
+        "t": "2026-12-16",
+        "c": 363.56
+      },
+      {
+        "t": "2026-12-17",
+        "c": 376.03
+      }
+    ],
+    "source": "CNBC"
+  },
+  "stock_fresh": true,
+  "news": [
+    {
+      "title": "Tesla’s “Ecological paradise” gets green light from City of Austin",
+      "url": "https://www.teslarati.com/tesla-giga-texas-ecological-paradise-approved/",
+      "source": "Teslarati",
+      "published": "2026-12-18T23:48:13+00:00"
+    },
+    {
+      "title": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHBnQVdXdFBaU05tNGpJQVY5eTMzQ1dYSVQydmUxNE00ZWlIeGcyaVB1WnFDLUI0X25JY3dQcC1aTTV6eW5mV0hkMGIyaFUzT1A2Vi1VTDNQRWwydkJ1SDZXNllVT0dtekF3X0RxaTJHTkszZlYySXJsQldsMUZ0ZjBkRXFzSllxejF2Nk5BemFiVk5wb2NfN2pRMlNCYW9SZTZiNg?oc=5",
+      "source": "KEYE",
+      "published": "2026-12-18T23:02:56+00:00"
+    },
+    {
+      "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5",
+      "source": "Barron's",
+      "published": "2026-12-18T21:35:00+00:00"
+    },
+    {
+      "title": "The Tesla Semi Had This Reviewer Skeptical. Now He Thinks It’s A Game Changer",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EYUFibmVkLUt1ODJTZUZZdG1ZXzYwRFFtdkwwYmZNMG13NHJ6OTd6bHVMc3I3V3E4T3ZmQ1NzTEZwNzZXZkVsREpPVDdUNGJhSEtzT3h3dXJta29sU0dPTHZzWnByR2sxWWlz?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-18T18:00:04+00:00"
+    },
+    {
+      "title": "Tesla Supercharging Prices Have Jumped 15% In A Year",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQczQ0SnQzcENDeGE3T2FvZTdYWnpVbHNiMnVsUGhGV2RxQnRpQTRwYy0xcjJxMW90ZnlPUUJWMGJ0c005S3pnLUZLZXEwR1J0Ukd0WUlEb2VNSjBRZmEtTlpjck8zMERTZ05JbElaNm13UHlQMlU0dlNiNmZLemRkRQ?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-18T17:51:12+00:00"
+    },
+    {
+      "title": "‘It Feels Like It Can Do Another 250,000 Miles’: High-Mileage Tesla Model 3 Needed Only One Minor Part Replacement",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ3h2ODRYNzJVcVVxcTl4N0I4bGtnTTEwQnZVTHhUcTBSZzZFLXhvX293bTRSY0V6dzlBSVowU2c1dDByTGJ1NW5pc0VzVW1DaWlCVkdvbk0yTDVUbmYzakVKVk5YNlE5UWVWY1otYV9jOGl1aVE0Z3R3bVd1djBGWEVKZmYxWkU3ZkZSSTh0MGRsN3l3bXVR?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-18T17:46:26+00:00"
+    },
+    {
+      "title": "Tesla looks to expand Robotaxi to Switzerland",
+      "url": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
+      "source": "Teslarati",
+      "published": "2026-12-18T17:35:41+00:00"
+    },
+    {
+      "title": "Tesla Is Killing The Cybertruck To Make Room For More Robotaxis",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0paSVNoOG12dHVYWXlPbERKNFNXT2xoUFhpdTBHMTMwbzRfZjBTVVJndFVFQ0Vtd04tR3dzSGZPYk5zbkJwT0k5Wk14b1BBSUg1TEVwb0htUklaS0dMU2xxLWs5QUJnU0xZMmY4VUtzalFodk1XYlBqUUR2dTVMU1BvVE4?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-18T17:34:06+00:00"
+    },
+    {
+      "title": "Will The Flying Tesla Roadster Be Street Legal? Nope.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1semRwNzBSZ2FUeVFFeDlSOWRBVEYzbUxpTWxMNU5OMk91aC15eWpTWnZUU2xNcjNpaXBTUWFWOGFfRmNSTjRCenFJNFZLRE1qQW03OWxKbTRiUG1vMVBIUDVKdkJFVnlJQzhLWDlLWWlnZElVZ3l2X212Q3U?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-18T17:29:18+00:00"
+    },
+    {
+      "title": "Tesla redesigns Model Y and Model 3 product pages with new trim layouts",
+      "url": "https://www.teslarati.com/tesla-model-3-y-product-pages/",
+      "source": "Teslarati",
+      "published": "2026-12-18T17:15:21+00:00"
+    },
+    {
+      "title": "Tesla Cybercab Cyber-Crashes In Austin While Taking 'Evasive Action'",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZmZyV0pvT29YX1J0eHdZZjFRckE4Njg5bWhWeV8yWTJsUE9XVmtRdXpfcDdJZWRhU0VZak1PLWJnNGhhbVhiVTBnTC1FSnliNGl1QWJLWlNhY1NSSUZUb3N3ZnlUS1BLWmlHc2IxYTZxOHFuaS1yZ3F3djlmVDk0NHVB?oc=5",
+      "source": "Jalopnik",
+      "published": "2026-12-18T17:14:20+00:00"
+    },
+    {
+      "title": "See How Tesla Tore Down The Model S Factory To Build Robots Instead",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xTkhlWGc5ZzJDSG9WR3QwS3RNN3pGSkR3UVlpM0Z5UFFVUGRhWVBBam96UzVkRGtLNE8zM3NJU20wb1QycWIwTXhKVWdpS3hFN1cwUU9pTTNETThtX0VOWWNpRlMwYU43c0xSdVkyVXBYakhhRVFSOUNjOE9SUQ?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-18T16:44:04+00:00"
+    },
+    {
+      "title": "Tesla Was Supposed To Be Losing Europe. The Data Says Otherwise",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5UXlPRmFOX0ZScVZ3dzJiWWUxdWgtd1JwV01veXhTTk1DSnJ1dU5GX0ZZNmpKd2o5akxuRmJ6N0trckItSEV1T0RsRGNxUlVYZElUU3VHYTBNLVliVU0zLUxKUml4V2dyTzNQUmsxeXFsQQ?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-18T14:36:47+00:00"
+    },
+    {
+      "title": "2026.44.25.8 Official Tesla Release Notes - Software Updates",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ2I1RXppZ3h6LWx6OVRQR3YzNEVWMlIyTVE0dW5PSWJHWWs3LVVnWkFXVW04QUU1d2ZhSDlvS2I1Uk4wSnQ4OV9PTk16UHpGQjlXR3JmN2RBb0NEMnB1U18tOURZSjJFS09xQ2NCbmFEWWNyXzBfTWw0SUdkZ1B5UWZ4dmQ2R1k?oc=5",
+      "source": "Not a Tesla App",
+      "published": "2026-12-18T13:43:08+00:00"
+    },
+    {
+      "title": "Tesla’s U.S. Sales Tanked In Q1. It Still Gained Market Share",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qaUZ1ZVpCRTAxRkZCZ3BiNG1pRFN3UFAwOGhPZEh1N1M3d1R2U21FRlpfemlHazFsMzJUQUlIODMwblhWT3h6RDRNbFlabkc5S25iTGxReGhxRXdmVjlBNUE3b1QxenJwZFpmUg?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-18T13:08:49+00:00"
+    },
+    {
+      "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkYwckx5RmpnZkRBOUpfM0JWMHkyb0U2Vl93NVRLV0VmR3BTOFRENS1hOS16c0xPckVhcTVOS1JNeUhvMzFKOEgtUWk3N1VmQ0YwTE1xdl9UZDFrLWN1LVFta0N0Uk80T1VtSEptTzdxQlNNNU5ZWm0yV3R2NWhBdQ?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-18T12:39:09+00:00"
+    },
+    {
+      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2pVYWU3LTFZdkFldWpSeEZwMzc4VEpDeUZBeWJHTlBoeXQwNTZKd0QwWGRBTUtBZy1fZE54Vm8ybTZDcGlMeGdfVnpUTnRlTDM0TVM0VmJzMlBiWjItd09iSVhFOGJDNWtfUkM0b0xDZ09ZSFlOcVJmdTd2SGpndWxOSDBORnFmc2Yxek5HcE9SVV9jSmZZa00ydXZ2Mm9lcXRCenBoOFBpeUw3UHc?oc=5",
+      "source": "The Verge",
+      "published": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "title": "Is The Battery Trashed? A Tesla Model Y Hits 111,000 Miles With Zero Home Charging",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWU12Ym03Zzh5QjQwbmthSjVQMDBfcW9HdzhyR1ljajlsQno3SUlCUWJadVNGaVdYRHN5bVZOVk5MSFJTVXQ3VDVhaTVFcXFrT2tCeUpOd0dsNmpzNXJzWUl6eEVmd0gxZnVyT18xbFZTM240MWlUN2NkZlpTcnpfZ2VZVzhLYUZxc3c?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-18T11:09:23+00:00"
+    },
+    {
+      "title": "Tesla Full Self-Driving will now overtake manual driving to avoid disaster",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTldaa3FCOEFSanNrT3dBaEdkdF9jby1pcU1XSzlkd1Q0S2dlcC1NZzVqS0FaUXhrVFMwbGJKSlk3NkdwTnJuX0hnOWZJNHo1UEZVOWJEakxxVVQ1SVp0LWEyTDF5RFpMbkVmU0lhSnBFVFhnb3NIUFBuT0tSRVB0TURzOGZjaXhtRVJRZGhBTWhsVE0?oc=5",
+      "source": "Teslarati",
+      "published": "2026-12-18T10:47:34+00:00"
+    },
+    {
+      "title": "Here Are All Of The Crazy Tricks The Tesla Roadster Just Did",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qTXdRanUyb3pvRGRhd0NCalRYMXZqZ0xKRkdBd0Y5ZnVtTnJ2cFFtRzlqSjd0c1Y4dmRpS2xveXZpc0F3czJyOEw3UEVLSF9VZjR5OFJmTVVjUDNPYkxERUdmd05SLUVQS2tvR01MenRNLWJPXzl3bw?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-18T10:44:00+00:00"
+    },
+    {
+      "title": "Tesla Cybercab crash: Police say robotaxi took 'evasive action'",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQanNza2prcGNWUGtvMmVQZm0xVXJrTFAwa2NvcTh3N1doVEtFSGUwQUlPYkhMNF82SUJQb2dNd2ZHMkxKRWdmMXFzZDdMUS1wTFVvbENmeHBOUG9KU3FnMi0tWFg5SHV5Q1ZvLURIUFJZVlU5V2FweTVPdUJqV3NJR2pDU3pjdkJzOUNiSDFsTWRDMmNpeWNwU3Fmc0xKNW8?oc=5",
+      "source": "Seeking Alpha",
+      "published": "2026-12-18T08:58:13+00:00"
+    },
+    {
+      "title": "Tesla 2026 Holiday Update (2026.44.25.8) Starts Rolling Out With FSD v15.1.3",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9veDd6M2ZwMzRaTDFIUVpBaVhTLU5Oc2xzVU5NWTM2c0dVQ0tNOW1rUi13Y211d0J2Z2laU21UOThpVmViY0xnQVdqdWtDNnJTWW81ekVMN0VQRDgxc1NkekVmS1NIWEIzZ1I0TA?oc=5",
+      "source": "BASENOR",
+      "published": "2026-12-18T07:04:51+00:00"
+    },
+    {
+      "title": "Tesla Santa Mode gets a snowy makeover in FSD v15",
+      "url": "https://www.teslarati.com/tesla-santa-mode-v15-1-3/",
+      "source": "Teslarati",
+      "published": "2026-12-18T07:00:21+00:00"
+    },
+    {
+      "title": "Round Rock police investigating crash involving Tesla Cybercab",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTg2SkcwY1Q1WlBWODkwbTJMYnQ2SXhNUnVjMVlqY25VZnIxOFdBYS1ubjVFT1JoVGlySk1fWWtqNWdlbGFpZnA4aWVQeWF5VzdPaG9vVnNyOVBtSjU3VGYzMnRKVjJFMVRxNnNPV1JDMDFLWVQ5V21YMnlrTEFGNkl5NVFYbkd5dWM0U04xc2dqSmczYTFESEFqTzJEYko2RGZkcmNFZ3VDMV81QmQyczMza2F1R2F6UHdWT1dfRThYbDE3SzQ4QkFIdDBBVDg4TGttNEV3?oc=5",
+      "source": "KVUE",
+      "published": "2026-12-18T00:00:12+00:00"
+    }
+  ],
+  "news_fresh": true,
+  "news_sources": {
+    "Electrek": 13,
+    "Teslarati": 6,
+    "Google News": 100
+  }
+}
